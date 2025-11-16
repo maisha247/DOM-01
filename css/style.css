@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+button{
+    margin-top: 20px;
+    margin-left: 20px;
+    padding: 10px 25px;
+    /* background: white; */
+    border-radius: 10px;
+    border: none;
+    color: tomato;
+    font-size: 50px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+h1{
+    color: red;
+}
+.green{
+    color: green;
+}
